@@ -188,7 +188,7 @@
     </tr>
     <tr>
       <td><b>상장</b></td>
-      <td><img src="./docs/images/awards/goricon_award.jpg" width="400"></td>
+      <td><img src="./docs/images/awards/goricon_award.jpg" width="400"/></td>
     </tr>
   </table>
 - ICPC 본선 진출
@@ -207,7 +207,7 @@
     </tr>
     <tr>
       <td><b>참가 확인서</b></td>
-      <td><img src="./docs/images/certificates/icpc_certificate.jpg" width="550"></td>
+      <td><img src="./docs/images/certificates/icpc_certificate.jpg" width="550"/></td>
     </tr>
   </table>
 ### [4.3](#table-of-contents). 개발 봉사 및 사회공헌 활동
@@ -244,7 +244,7 @@
     </tr>
     <tr>
       <td><b>취득 증빙자료</b></td>
-      <td></td>
+      <td><img src="./docs/images/certificates/sqld_certificate.jpg" width="400"/></td>
     </tr>
   </table>
 
