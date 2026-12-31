@@ -41,7 +41,7 @@
 ## [2](#table-of-contents). 기술 스택
 - **Programming Languages:** Java, Python, C++, C
 - **Frontend:** HTML, JavaScript
-- **Backend:** JSP, Servlet, JDBC
+- **Backend:** Spring MVC, JSP, Servlet, JDBC
 - **Database:** Oracle SQL
 - **Server:** Apache Tomcat
 - **Cloud & Infrastructure:** AWS EC2, AWS S3
